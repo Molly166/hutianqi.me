@@ -1,3 +1,1 @@
-# hutianqi.me
-
-Hu Tianqi's personal website, using an interactive map and timeline notes to document education, work, and life.
+website：https://hutianqi.me
